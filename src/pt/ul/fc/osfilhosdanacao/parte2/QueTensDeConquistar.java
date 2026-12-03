@@ -7,10 +7,12 @@ public class QueTensDeConquistar {
         System.out.println("Que tens de conquistar");
         // Este compasso de espera estava aqui para testar o programa com muita carga. E para
         // apagar antes de correr a serio! Caso contrario demora imenso tempo!
+        /*
         long fim = System.nanoTime() + 10_000 * 1_000_000L;
         while (System.nanoTime() < fim) {
             // espera ativa
         }
+         */
     }
 
     public static void aiEstesSaoOsFilhosDaNacao() {
@@ -37,7 +39,7 @@ public class QueTensDeConquistar {
     public static void seACruzESalvacao() {
         // TODO: Sem argumentos, corre em modo lento, que e apenas para testes. Em producao
         // e preciso passar true.
-        seACruzESalvacao(false);
+        seACruzESalvacao(true);
     }
 
     public static void seACruzESalvacao(boolean rapido) {
@@ -66,7 +68,7 @@ public class QueTensDeConquistar {
         System.out.println("Presa é uma ordem");
         // Este atraso so foi posto para testes. Mudar para 0 quando acabarem os testes,
         // senao fica tudo lentissimo...
-        QueNaoPodesQuebrar.queNaoPodesQuebrar(1000 * 5);
+        QueNaoPodesQuebrar.queNaoPodesQuebrar(0 /* 1000 * 5 */);
         QueNaoPodesQuebrar.oDesfacinadoOficioDaVitoria();
     }
 }
